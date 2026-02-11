@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Registration form</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+   <style>
+    body{
+        background-image: linear-gradient(to left bottom, #d28ef2, #d995f1, #df9df0, #e5a4ef, #eaacef, #e2b3f4, #dbbaf8, #d5c0fa, #c2c6fc, #b3cbfa, #a9cff3, #a5d1eb);
+        background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+height: 700px;
+    }
+form{
+padding-left: 30rem;
+
+}
+.verification{
+
+    padding-left: 12rem;
+}
+.verification img{
+    padding-left: 10px;
+    height: 20px;
+    width: 20px;
+    bac
+}
+.hero{
+    width:560px;
+    height: 30px;
+    border-color: white;
+}
+.sec{
+    width:275px;
+     height: 30px;
+     border-color: white;
+}
+
+</style> 
+</head>
+<body>
+    <form>
+<h1>School Championship Registration Form</h1>
+<label for="School">School Name<sup style="color:red;">*</sup></label><br>
+<input type="text" required id="schoolname" class="hero"><br><br>
+
+
+<label for="Schooler">Schooler Name<sup style="color:red;">*</sup></label><br>
+<input type="text" required id="schoolername" placeholder="First" class="sec">
+<input type="text" required id="schoolername"  placeholder="Last" class="sec"><br><br>
+
+<label for="Parent">Parent Name<sup style="color:red;">*</sup></label><br>
+<input type="text" required id="Parent" placeholder="First" class="sec">
+<input type="text" required id="Parent"  placeholder="Last" class="sec"><br><br>
+
+<label>Parent phone:<sup style="color: red;">*</sup></label><br>
+<input type="text" pattern="^[6-9]{1}[0-9]{9}" placeholder="### ### ####" class="hero"><br><br>
+
+<label>Parent email:<sup style="color: red;">*</sup></label><br>
+<input type="email"  class="hero"><br><br>
+
+<label>Preffered Sports:<sup style="color: red;">*</sup></label><br>
+<input type="text" class="hero"><br><br>
+
+<div class="verification">
+<label>Verification<sup style="color: red;">*</sup></label><br>
+<button style="background-color: white; border-color: white;"><input type="checkbox">I'm not roboat<img src="./captcha.png"></button><br><br>
+</div><br>
+<input type="submit" style="background-color: blue; margin-left: 13rem; color:white; height: 30px; width:90px">
+
+</form>
+</body>
+</html>

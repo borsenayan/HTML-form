@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<style>
+body{
+    height: 600px;
+    width: 700px;
+   margin-left: 28%;
+    
+    margin-right: 28%;
+    background-color: rgb(45, 122, 222);
+}
+#section{
+    background-color: white;
+    height: 600px;
+    border: 1px solid black;
+}
+h1{
+    padding:10px;
+}
+h3{
+    padding:10px;
+}
+
+.first{
+display: flex;
+margin:10px;
+padding:10px;
+
+}
+.second{
+    display: flex;
+margin:10px;
+padding:10px;
+}
+.third{
+        display: flex;
+margin:10px;
+padding:10px;
+}
+.fourth{
+        display: flex;
+margin:10px;
+padding:10px;
+}
+button{
+    margin:20px;
+    width:100px;
+    background-color: rgb(45, 122, 222);
+    color:white;
+    border-color: white;
+}
+
+</style>
+</head>
+<body>
+    <section id="section">
+<h1>Registration</h1>
+
+<form>
+    <section id="section1">
+        <h3>Personal Detail</h3>
+<div class="first">
+    
+<div ><label for="fullname">Full Name</label><br>
+<input type="text" id="fullname" placeholder="Enter Full Name">
+</div>
+
+<div style="margin-left: 60px;"><label>Date of Birth</label><br>
+<input type="date" placeholder="Enter Date of Birth">
+</div>
+
+<div style="margin-left: 60px;"><label>Email</label><br>
+<input type="email" placeholder="Enter Your Emal">
+</div>
+</div>
+
+<div class="second">
+<div><label>Mobile No</label><br>
+<input type="text" pattern="^[6-9]{1}[0-9]{9}" placeholder="Enter Mobile No">
+</div>
+
+<div style="margin-left: 60px;"><label>Gender:</label><br>
+<input type="radio" value="male" name="gender"/>Male
+ <input type="radio" value="female" name="gender"/>Female
+ </div>
+
+ <div style="margin-left: 60px;"><label>Occupation</label><br>
+ <input type="text" placeholder="Enter Occupation"><br>
+  </div>
+  </div> 
+
+   </section>
+
+   <section id="section2">
+<h3>Identity Details</h3>
+<div class="third">
+
+<div><label>ID Type</label>
+<input type="text" value="Enter ID Type"></div>
+
+<div style="margin-left: 20px;"><label>ID Number</label>
+<input type="number" placeholder="Enter ID Number">
+</div>
+
+<div style="margin-left: 10px;"><label>Issue Authority</label>
+<input type="text"placeholder="Enter Issue Department">
+</div>
+</div>
+
+<div class="fourth">
+<div><label>Isssue Date</label><br>
+<input type="date" name="Enter Issue Date">
+</div>
+
+
+
+<div style="margin-left: 100px;"><label>Issue State</label><br>
+<select  name="State" >
+    <option placeholder="Enter Issue state" >Enter Issue state</option>
+    <option value="Maharastra" >Maharastra</option>
+    <option value="Delhi">Delhi</option>
+    <option value="Gujrat">Gujrat</option>
+    <option value="Rajasthan">Rajasthan</option>
+    <option value="TamilNadu">TamilNadu</option>
+    <option value="WestBengal">WestBengal</option>
+    <option value="Goa">Goa</option>
+</select></div>
+
+<div style="margin-left: 100px;"><label>Expirt Date</label><br>
+<input type="date"></div>
+</div>
+</div>
+
+</section><br>
+<button>Next<i class="fa-solid fa-arrow-right"></i></button>
+ 
+    
+  
+    </form>
+
+ </section>
+</body>
+</html>    
